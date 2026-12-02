@@ -19,6 +19,7 @@ The app works from a project path (for example, `https://username.github.io/repo
 - Five difficulty levels, unlocked after 0, 3, 8, 15, and 25 completed games.
 - Sudoku generation with a unique solution for each new puzzle.
 - Notes, hints, undo, pause, keyboard input, conflict highlighting, and autosave.
+- A brief, theme-colored confetti burst on completion, with reduced-motion support.
 - A label below the board when no logical placement is found from the current numbers.
 - Per-game history, solve times, mistakes, hints, streak, average and best time.
 - Share links for active puzzles and completed games, plus a JSON stats export.
